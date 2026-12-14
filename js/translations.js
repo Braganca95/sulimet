@@ -257,6 +257,7 @@ const translations = {
         "downloads.section.metalworking": "Metalworking",
         "downloads.section.electrical": "Electrical Systems",
         "downloads.section.prr": "PRR",
+        "downloads.section.ethics": "Code of Ethics and Conduct",
         "downloads.files.iso9001_en": "ISO 9001 Certificate (EN)",
         "downloads.files.iso9001_pt": "ISO 9001 Certificate (PT)",
         "downloads.files.quality_env": "Quality & Environmental Certificate",
@@ -267,6 +268,7 @@ const translations = {
         "downloads.files.prr_datasheet": "PRR Project Technical Datasheet",
         "downloads.files.prr_project_sheet": "PRR Project Sheet (Internationalization)",
         "downloads.files.compete2030_datasheet": "COMPETE 2030 Operation Sheet",
+        "downloads.files.anti_corruption_code": "Anti-Corruption Code of Conduct",
 
         // Contacts Page
         "contacts.title": "Contacts",
@@ -531,6 +533,7 @@ const translations = {
         "downloads.section.metalworking": "Metalomecânica",
         "downloads.section.electrical": "Sistemas Elétricos",
         "downloads.section.prr": "PRR",
+        "downloads.section.ethics": "Código de Ética e Conduta",
         "downloads.files.iso9001_en": "Certificado ISO 9001 (EN)",
         "downloads.files.iso9001_pt": "Certificado ISO 9001 (PT)",
         "downloads.files.quality_env": "Certificado de Qualidade e Ambiente",
@@ -541,6 +544,7 @@ const translations = {
         "downloads.files.prr_datasheet": "Ficha Técnica do Projeto PRR",
         "downloads.files.prr_project_sheet": "Ficha de Projeto PRR (Internacionalização)",
         "downloads.files.compete2030_datasheet": "Ficha de Operação COMPETE 2030",
+        "downloads.files.anti_corruption_code": "Código de Conduta Anticorrupção",
 
         // Contacts Page
         "contacts.title": "Contactos",
