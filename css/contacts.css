@@ -58,6 +58,22 @@
     margin: 0 0 2.5rem 0;
 }
 
+/* ----- Ethics Committee intro text ----- */
+.ethics-intro {
+    font-size: 1.125rem;
+    color: #3f3a34;
+    line-height: 1.6;
+    max-width: 50rem;
+    margin: 0 0 1.5rem 0;
+}
+
+.ethics-channels-title {
+    font-size: 1.125rem;
+    font-weight: 700;
+    color: #CF132B;
+    margin: 0 0 2rem 0;
+}
+
 /* ----- Contacts grid + cards
    (cloned from css/metalworking.css so this page does not need
    to load metalworking.css)

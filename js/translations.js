@@ -274,7 +274,14 @@ const translations = {
         "contacts.title": "Contacts",
         "contacts.tagline": "Talk to us.",
         "contacts.section.metalworking": "Metalworking",
-        "contacts.section.electrical": "Electrical Systems"
+        "contacts.section.electrical": "Electrical Systems",
+        "contacts.section.ethics": "Ethics Committee",
+        "contacts.ethics.intro": "Any deviations from this Code of Ethics and Conduct must be reported to the Ethics and Conduct Committee (CEC) of the Sulimet organization. The matter will be handled confidentially by an independent committee, with the aim of resolving the reported issue.",
+        "contacts.ethics.channels_title": "You MUST use one of the following communication channels:",
+        "contacts.ethics.email.title": "Email",
+        "contacts.ethics.post.title": "Postal Mail",
+        "contacts.ethics.post.portugal": "CEC<br>Rua Zona Industrial de Canedo, 713<br>4525-062 Canedo - VFR | Portugal",
+        "contacts.ethics.post.morocco": "CEC<br>Ilot 60 Zone Franche D'Exportation A&eacute;roport<br>Tanger 90 000 Maroc &ndash; BP: 318"
     },
     pt: {
         // Navigation
@@ -550,7 +557,14 @@ const translations = {
         "contacts.title": "Contactos",
         "contacts.tagline": "Fale connosco.",
         "contacts.section.metalworking": "Metalomecânica",
-        "contacts.section.electrical": "Sistemas Elétricos"
+        "contacts.section.electrical": "Sistemas Elétricos",
+        "contacts.section.ethics": "Comissão de Ética e Conduta",
+        "contacts.ethics.intro": "Quaisquer desvios do presente Código de Ética e Conduta devem ser reportados à Comissão de Ética e Conduta, CEC, da organização Sulimet. O tema será tratado de forma confidencial por uma comissão independente, com o objetivo de resolução do problema reportado.",
+        "contacts.ethics.channels_title": "DEVE usar um dos seguintes canais de comunicação:",
+        "contacts.ethics.email.title": "Email",
+        "contacts.ethics.post.title": "Carta Postal",
+        "contacts.ethics.post.portugal": "CEC<br>Rua Zona Industrial de Canedo, 713<br>4525-062 Canedo - VFR | Portugal",
+        "contacts.ethics.post.morocco": "CEC<br>Ilot 60 Zone Franche D'Exportation A&eacute;roport<br>Tanger 90 000 Maroc &ndash; BP: 318"
     }
 };
 
